@@ -1,0 +1,47 @@
+{
+  "dataset": "FD001",
+  "n_train_units": 100,
+  "n_test_units": 100,
+  "n_sensors_used": 15,
+  "n_features": 91,
+  "best_model": "Gradient Boosting (HistGB)",
+  "cv": {
+    "Ridge (baseline linéaire)": {
+      "rmse": 18.375661406307724,
+      "mae": 14.638173882006878,
+      "nasa_score": 127171.85119048384
+    },
+    "Random Forest": {
+      "rmse": 15.475232816503786,
+      "mae": 10.549060431380605,
+      "nasa_score": 96417.15747421191
+    },
+    "Gradient Boosting (HistGB)": {
+      "rmse": 15.393555677297892,
+      "mae": 10.364275168989904,
+      "nasa_score": 101289.42119788931
+    }
+  },
+  "test": {
+    "Ridge (baseline linéaire)": {
+      "rmse": 19.267254822410123,
+      "mae": 14.643821422202764,
+      "nasa_score": 742.1811629532391
+    },
+    "Random Forest": {
+      "rmse": 15.50128853675301,
+      "mae": 11.198503217044879,
+      "nasa_score": 408.3907052146385
+    },
+    "Gradient Boosting (HistGB)": {
+      "rmse": 14.637568051422264,
+      "mae": 10.32171867203652,
+      "nasa_score": 365.69120168241545
+    }
+  },
+  "predictive_threshold": 10,
+  "savings_vs_reactive_pct": 83.19010032082294,
+  "savings_vs_preventive_pct": 35.19432328592941,
+  "failures_avoided_pct": 100.0,
+  "runtime_s": 210.2
+}

@@ -1,0 +1,4 @@
+politique,pannes,interventions_planifiees,cycles_exploites,cycles_gaspilles_moyens,cout_total,cout_par_1000_cycles
+Réactive (on répare après la panne),100,0,20631,0.0,25000000.0,1211768.6975910037
+Préventive (tous les 134 cycles),1,99,13394,73.1010101010101,4210000.0,314319.84470658505
+Prédictive (seuil RUL ≤ 10 cycles),0,100,19637,9.94,4000000.0,203697.10240871823

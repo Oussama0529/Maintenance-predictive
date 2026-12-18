@@ -14,9 +14,9 @@ des équipements industriels), refait ici de bout en bout sur des données publi
 ## Résultats
 
 <!-- RESULTS:START -->
-- **100 % des pannes évitées** et **83 % de coûts de maintenance en moins** que la maintenance réactive
-- **35 % d'économie** par rapport au meilleur calendrier préventif fixe
+- **−35 % de coûts de maintenance** par rapport au meilleur calendrier préventif fixe
 - Durée de vie restante prédite à **±10.3 cycles** en moyenne (MAE) sur 100 moteurs jamais vus · RMSE 14.6
+- Par rapport à une maintenance réactive : 100 % des pannes évitées et −83 % de coûts
 - Meilleur modèle : Gradient Boosting (HistGB), choisi parmi 3 en validation croisée groupée par moteur
 
 | Modèle | RMSE validation croisée | RMSE test | MAE test | Score NASA test |
@@ -26,6 +26,8 @@ des équipements industriels), refait ici de bout en bout sur des données publi
 | Gradient Boosting (HistGB) | 15.39 | 14.64 | 10.32 | 366 |
 
 *Hypothèses de coût : panne 250 000 €, intervention planifiée 40 000 € (ajustables dans le dashboard).*
+
+**Limites :** données simulées par la NASA, plus régulières que celles d'une usine réelle ; le seuil d'alerte (RUL ≤ 10 cycles) est choisi sur les mêmes données que celles qui mesurent le gain, donc ces économies sont une estimation optimiste.
 <!-- RESULTS:END -->
 
 ## Ce que fait le dashboard

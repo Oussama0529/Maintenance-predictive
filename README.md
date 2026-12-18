@@ -1,6 +1,6 @@
 # Maintenance prédictive industrielle — prédire les pannes avant qu'elles n'arrivent
 
-> **Démo en ligne :** [lien Streamlit à ajouter] · **Auteur :** Oussama Najib — Data & BI Analyst · [LinkedIn à ajouter]
+> **Démo en ligne :** [lien Streamlit à ajouter] · **Auteur :** Oussama Najib — Data & BI Analyst · [LinkedIn](https://www.linkedin.com/in/oussama-najib-6727691aa/)
 
 Une panne non planifiée sur un équipement industriel coûte plusieurs fois le prix d'une intervention
 planifiée : arrêt de production, réparation lourde, risques de sécurité. Ce projet estime, pour chaque

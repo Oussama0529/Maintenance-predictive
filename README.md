@@ -6,7 +6,7 @@ Une panne non planifiée sur un équipement industriel coûte plusieurs fois le 
 planifiée : arrêt de production, réparation lourde, risques de sécurité. Ce projet estime, pour chaque
 équipement d'une flotte, sa **durée de vie restante (RUL)** à partir de ses capteurs, déclenche des
 alertes et chiffre l'**économie** d'une maintenance prédictive par rapport aux approches réactive et
-préventive.
+préventiveS
 
 Il prolonge mon stage de fin d'études chez **OCP** (supervision temps réel et détection d'anomalies sur
 des équipements industriels), refait ici de bout en bout sur des données publiques.
